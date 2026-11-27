@@ -51,11 +51,11 @@ the same setup can be used for other frequency of operation.
 
 ### PARABOLICANTENNA
 
-Beam voltage :
+Beam voltage :235V
 
-Beam current :
+Beam current :164mv
 
-Repeller voltage :
+Repeller voltage :42v.
 
 ## GRAPH:
 <img width="700" height="935" alt="image" src="https://github.com/user-attachments/assets/0837f343-3dcc-4fb5-99a2-8f0a0ee725a5" />
@@ -64,6 +64,6 @@ Repeller voltage :
 
 Thus the polar pattern and the gain of a waveguide horn antenna and parabolicantenna was measured and plotted.
 
-Beamwidth of horn antenna :
+Beamwidth of horn antenna :20°
 
 Beamwidth of parabolic antenna:
