@@ -1,4 +1,8 @@
 # Ex-7-B-RADIATION-PATTERN-OF-HORN-PARABOLIC-ANTENNAS
+##NAME:JASHWANTH.P
+##REG NO:212225060098
+
+
 ## Aim:
 To measure the polar pattern and the gain of a waveguide horn antenna and parabolic antenna.
 
@@ -41,12 +45,9 @@ the same setup can be used for other frequency of operation.
 <img width="638" height="177" alt="image" src="https://github.com/user-attachments/assets/8bbae29d-7cc3-43a4-8f52-57f76b088dab" />
 
 ## TABULATION:
+<img width="684" height="870" alt="image" src="https://github.com/user-attachments/assets/39ed3a84-dd87-4fda-921a-23aaf35a7407" />
 
 ### HORN ANTENNA
-
-Beam voltage :
-
-Beam current :
 
 ### PARABOLICANTENNA
 
@@ -56,9 +57,9 @@ Beam current :
 
 Repeller voltage :
 
-~~~
-V1 : 
-~~~
+## GRAPH:
+<img width="700" height="935" alt="image" src="https://github.com/user-attachments/assets/0837f343-3dcc-4fb5-99a2-8f0a0ee725a5" />
+
 ## RESULT:
 
 Thus the polar pattern and the gain of a waveguide horn antenna and parabolicantenna was measured and plotted.
